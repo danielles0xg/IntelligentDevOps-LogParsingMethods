@@ -1,0 +1,3 @@
+Dataset,Raw Logs,Total Sequences,Train Sequences,Test Sequences,Unique Templates,Avg Seq Length,Anomaly Rate
+HDFS,2000,1994,1395,599,14,1.0,Unknown
+BGL,2000,1981,1386,595,120,20.0,26.40%
